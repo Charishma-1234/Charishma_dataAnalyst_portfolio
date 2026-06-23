@@ -138,6 +138,73 @@ body::after {
 ::-webkit-scrollbar-track { background: var(--paper2); }
 ::-webkit-scrollbar-thumb { background: var(--lavender); border-radius: 4px; }
 
+/* ── IEEE PUBLICATION STYLES ── */
+.ieee-badge-btn {
+  background: #006699 !important;
+  color: white !important;
+  border: none !important;
+  font-family: var(--font-mono) !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.5px;
+  padding: 4px 10px !important;
+  border-radius: 6px !important;
+  text-decoration: none;
+  display: inline-flex; align-items: center; gap: 4px;
+  box-shadow: 2px 2px 0 rgba(0,102,153,0.3);
+  transition: all 0.2s;
+}
+.ieee-badge-btn:hover { transform: translate(-1px,-1px); box-shadow: 3px 3px 0 rgba(0,102,153,0.4) !important; }
+
+.ieee-pub-banner {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  margin-top: 10px; margin-bottom: 2px;
+  background: linear-gradient(135deg, rgba(0,102,153,0.08), rgba(0,102,153,0.03));
+  border: 1.5px solid rgba(0,102,153,0.25);
+  border-left: 4px solid #006699;
+  border-radius: 6px; padding: 8px 12px;
+}
+.ieee-star {
+  color: #006699; font-size: 16px; flex-shrink: 0;
+  animation: ieee-pulse 2.5s ease-in-out infinite;
+}
+@keyframes ieee-pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.7;transform:scale(1.15)} }
+.ieee-text {
+  font-family: var(--font-body); font-size: 12px; color: #004d73;
+  flex: 1; line-height: 1.4;
+}
+.ieee-link {
+  font-family: var(--font-mono); font-size: 10px; color: #006699;
+  text-decoration: none; font-weight: 600; letter-spacing: 0.5px;
+  border-bottom: 1px dashed rgba(0,102,153,0.4);
+  white-space: nowrap; flex-shrink: 0;
+  transition: color 0.2s;
+}
+.ieee-link:hover { color: #003d5c; }
+
+.ieee-full-cta {
+  display: flex; align-items: center; gap: 12px;
+  margin-top: 16px; padding: 14px 16px;
+  background: linear-gradient(135deg, #f0f7fb, #e6f2f8);
+  border: 1.5px solid rgba(0,102,153,0.3);
+  border-radius: 10px; text-decoration: none;
+  transition: all 0.2s;
+  box-shadow: 3px 3px 0 rgba(0,102,153,0.12);
+}
+.ieee-full-cta:hover { transform: translate(-2px,-2px); box-shadow: 5px 5px 0 rgba(0,102,153,0.2); border-color: rgba(0,102,153,0.5); }
+.ieee-cta-icon { font-size: 22px; flex-shrink: 0; }
+.ieee-cta-title {
+  font-family: var(--font-mono); font-size: 11px; font-weight: 700;
+  color: #006699; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 2px;
+}
+.ieee-cta-sub {
+  font-family: var(--font-body); font-size: 12px; color: var(--ink2); line-height: 1.4;
+}
+.ieee-cta-arrow {
+  font-size: 20px; color: #006699; margin-left: auto; flex-shrink: 0;
+  font-family: var(--font-hand);
+}
+
 
 
 /* ================================================================
@@ -1157,7 +1224,15 @@ footer { background: var(--ink); padding: 40px 48px; position: relative; z-index
         <div class="proj-header ph-lav">
           <div class="proj-header-top">
             <div class="proj-type pt-lav">// Academic · ML Research</div>
-            <div class="proj-links"><a href="https://github.com" class="pl-btn">⚙</a></div>
+            <div class="proj-links">
+              <a href="https://ieeexplore.ieee.org/document/11564997" target="_blank" class="pl-btn ieee-badge-btn" title="Published on IEEE Xplore">📄 IEEE</a>
+              <a href="https://github.com" class="pl-btn">⚙</a>
+            </div>
+          </div>
+          <div class="ieee-pub-banner">
+            <span class="ieee-star">★</span>
+            <span class="ieee-text"><strong>Published in IEEE</strong> — An Evolutionary Computing Model for Financial Distress Prediction</span>
+            <a href="https://ieeexplore.ieee.org/document/11564997" target="_blank" class="ieee-link">View on IEEE Xplore ↗</a>
           </div>
           <svg width="100%" height="60" viewBox="0 0 300 60" fill="none" style="margin-top:8px;">
             <circle cx="30" cy="20" r="5" fill="var(--lavender)" opacity="0.6"/><circle cx="30" cy="35" r="5" fill="var(--lavender)" opacity="0.6"/><circle cx="30" cy="50" r="5" fill="var(--lavender)" opacity="0.6"/>
@@ -1185,6 +1260,14 @@ footer { background: var(--ink); padding: 40px 48px; position: relative; z-index
             <div class="pm-box pm-lav"><span class="pm-num">↑F1</span><div class="pm-lbl">Imbalanced Data</div></div>
           </div>
           <div class="proj-tools"><span class="tool-tag">Python</span><span class="tool-tag">Genetic Algorithm</span><span class="tool-tag">Neural Networks</span><span class="tool-tag">scikit-learn</span></div>
+          <a href="https://ieeexplore.ieee.org/document/11564997" target="_blank" class="ieee-full-cta">
+            <span class="ieee-cta-icon">🏛️</span>
+            <div>
+              <div class="ieee-cta-title">Published · IEEE Xplore</div>
+              <div class="ieee-cta-sub">An Evolutionary Computing Model for Financial Distress Prediction</div>
+            </div>
+            <span class="ieee-cta-arrow">↗</span>
+          </a>
         </div>
       </div>
     </div>
